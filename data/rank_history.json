@@ -515,7 +515,7 @@
     "first_seen": "2026-09-14"
   },
   "underoath-2026": {
-    "rank": 7,
+    "rank": 8,
     "panel": "top",
     "first_seen": "2026-09-14"
   },
@@ -770,7 +770,7 @@
     "first_seen": "2026-11-04"
   },
   "jason-bonham-2026": {
-    "rank": 16,
+    "rank": 17,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
@@ -785,8 +785,8 @@
     "first_seen": "2026-11-04"
   },
   "meshell-ndegeocello-2027": {
-    "rank": 19,
-    "panel": "bottom",
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-04"
   },
   "state-champs-2026": {
@@ -795,12 +795,12 @@
     "first_seen": "2026-11-04"
   },
   "montell-fish-2026": {
-    "rank": 17,
+    "rank": 16,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "chelsea-cutler-2027": {
-    "rank": 18,
+    "rank": 17,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -825,7 +825,7 @@
     "first_seen": "2026-11-04"
   },
   "tamar-braxton-2026": {
-    "rank": 6,
+    "rank": 7,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -850,12 +850,12 @@
     "first_seen": "2026-11-05"
   },
   "key-glock-2026": {
-    "rank": 13,
+    "rank": 12,
     "panel": "bottom",
     "first_seen": "2026-11-05"
   },
   "meek-mill-2026": {
-    "rank": 14,
+    "rank": 13,
     "panel": "bottom",
     "first_seen": "2026-11-06"
   },
@@ -880,12 +880,12 @@
     "first_seen": "2026-11-11"
   },
   "alan-walker-2027": {
-    "rank": 6,
+    "rank": 15,
     "panel": "bottom",
     "first_seen": "2026-11-12"
   },
   "flo-2027": {
-    "rank": 8,
+    "rank": 6,
     "panel": "top",
     "first_seen": "2026-11-12"
   },
@@ -900,7 +900,7 @@
     "first_seen": "2026-11-14"
   },
   "beartooth-2026": {
-    "rank": 12,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-11-15"
   },
@@ -910,7 +910,7 @@
     "first_seen": "2026-11-15"
   },
   "kameron-marlowe-2027": {
-    "rank": 20,
+    "rank": 19,
     "panel": "top",
     "first_seen": "2026-11-15"
   },
@@ -975,7 +975,7 @@
     "first_seen": "2026-11-18"
   },
   "stella-lefty-2027": {
-    "rank": 15,
+    "rank": 14,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -1005,7 +1005,7 @@
     "first_seen": "2026-11-25"
   },
   "men-without-hats-2026": {
-    "rank": 19,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-11-26"
   },
@@ -1013,5 +1013,10 @@
     "rank": 10,
     "panel": "bottom",
     "first_seen": "2026-11-26"
+  },
+  "michelle-branch-2027": {
+    "rank": 16,
+    "panel": "bottom",
+    "first_seen": "2026-11-29"
   }
 }
