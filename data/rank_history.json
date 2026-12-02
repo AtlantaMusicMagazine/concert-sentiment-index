@@ -760,22 +760,22 @@
     "first_seen": "2026-11-04"
   },
   "wolves-in-throne-room-2027": {
-    "rank": 5,
+    "rank": 10,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 4,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
   "jason-bonham-2026": {
-    "rank": 20,
+    "rank": 19,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "stephen-wilson-jr-2026": {
-    "rank": 10,
+    "rank": 9,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
@@ -785,12 +785,12 @@
     "first_seen": "2026-11-04"
   },
   "meshell-ndegeocello-2027": {
-    "rank": 19,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "state-champs-2026": {
-    "rank": 13,
+    "rank": 16,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -800,17 +800,17 @@
     "first_seen": "2026-11-04"
   },
   "chelsea-cutler-2027": {
-    "rank": 18,
-    "panel": "top",
-    "first_seen": "2026-11-04"
-  },
-  "tesseract-2027": {
     "rank": 15,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
+  "tesseract-2027": {
+    "rank": 14,
+    "panel": "top",
+    "first_seen": "2026-11-04"
+  },
   "samantha-fish-2026": {
-    "rank": 12,
+    "rank": 13,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -820,7 +820,7 @@
     "first_seen": "2026-11-04"
   },
   "bella-poarch-2027": {
-    "rank": 14,
+    "rank": 12,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -845,18 +845,18 @@
     "first_seen": "2026-11-05"
   },
   "thievery-corporation-2026": {
-    "rank": 16,
-    "panel": "bottom",
-    "first_seen": "2026-11-05"
-  },
-  "key-glock-2026": {
     "rank": 11,
     "panel": "bottom",
     "first_seen": "2026-11-05"
   },
-  "meek-mill-2026": {
+  "key-glock-2026": {
     "rank": 12,
     "panel": "bottom",
+    "first_seen": "2026-11-05"
+  },
+  "meek-mill-2026": {
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-06"
   },
   "whitechapel-2026": {
@@ -930,12 +930,12 @@
     "first_seen": "2026-11-17"
   },
   "yacht-rock-revue-2026": {
-    "rank": 1,
+    "rank": 2,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "penelope-road-2026": {
-    "rank": 2,
+    "rank": 1,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -985,12 +985,12 @@
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 7,
+    "rank": 4,
     "panel": "bottom",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 8,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 9,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
