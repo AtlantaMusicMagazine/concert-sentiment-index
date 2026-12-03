@@ -765,7 +765,7 @@
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 5,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
@@ -825,7 +825,7 @@
     "first_seen": "2026-11-04"
   },
   "tamar-braxton-2026": {
-    "rank": 7,
+    "rank": 6,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -850,13 +850,13 @@
     "first_seen": "2026-11-05"
   },
   "key-glock-2026": {
-    "rank": 12,
-    "panel": "bottom",
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-05"
   },
   "meek-mill-2026": {
-    "rank": 20,
-    "panel": "top",
+    "rank": 12,
+    "panel": "bottom",
     "first_seen": "2026-11-06"
   },
   "whitechapel-2026": {
@@ -885,7 +885,7 @@
     "first_seen": "2026-11-12"
   },
   "flo-2027": {
-    "rank": 6,
+    "rank": 7,
     "panel": "top",
     "first_seen": "2026-11-12"
   },
@@ -980,7 +980,7 @@
     "first_seen": "2026-11-18"
   },
   "pablo-alboran-2027": {
-    "rank": 6,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -990,7 +990,7 @@
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 7,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 8,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
