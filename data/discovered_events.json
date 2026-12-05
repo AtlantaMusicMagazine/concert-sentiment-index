@@ -1753,5 +1753,20 @@
     "seatgeek_performer_slug": "under-ath",
     "wikipedia_title": "UNDER\u00d8ATH",
     "bandsintown_artist": "UNDER\u00d8ATH"
+  },
+  {
+    "id": "homixide-gang-2026",
+    "seed_score": 50,
+    "name": "Homixide Gang",
+    "artist": "Homixide Gang",
+    "venue": "The Tabernacle",
+    "date": "2026-12-13",
+    "genre": "Hip-Hop",
+    "spotify_artist_id": "",
+    "musicbrainz_mbid": "",
+    "tm_attraction_id": "K8vZ917_WCf",
+    "seatgeek_performer_slug": "homixide-gang",
+    "wikipedia_title": "Homixide_Gang",
+    "bandsintown_artist": "Homixide Gang"
   }
 ]

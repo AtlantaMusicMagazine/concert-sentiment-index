@@ -760,23 +760,23 @@
     "first_seen": "2026-11-04"
   },
   "wolves-in-throne-room-2027": {
-    "rank": 10,
-    "panel": "bottom",
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 5,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
   "jason-bonham-2026": {
-    "rank": 19,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "stephen-wilson-jr-2026": {
-    "rank": 9,
-    "panel": "bottom",
+    "rank": 19,
+    "panel": "top",
     "first_seen": "2026-11-04"
   },
   "joy-oladokun-2026": {
@@ -785,7 +785,7 @@
     "first_seen": "2026-11-04"
   },
   "meshell-ndegeocello-2027": {
-    "rank": 18,
+    "rank": 17,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -820,7 +820,7 @@
     "first_seen": "2026-11-04"
   },
   "bella-poarch-2027": {
-    "rank": 12,
+    "rank": 10,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -845,12 +845,12 @@
     "first_seen": "2026-11-05"
   },
   "thievery-corporation-2026": {
-    "rank": 20,
-    "panel": "top",
+    "rank": 15,
+    "panel": "bottom",
     "first_seen": "2026-11-05"
   },
   "key-glock-2026": {
-    "rank": 15,
+    "rank": 16,
     "panel": "bottom",
     "first_seen": "2026-11-05"
   },
@@ -935,12 +935,12 @@
     "first_seen": "2026-11-18"
   },
   "penelope-road-2026": {
-    "rank": 3,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "electric-avenue-the-80-s-mtv-experience-2027": {
-    "rank": 2,
+    "rank": 3,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -980,27 +980,27 @@
     "first_seen": "2026-11-18"
   },
   "pablo-alboran-2027": {
-    "rank": 6,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 7,
+    "rank": 9,
     "panel": "bottom",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 8,
+    "rank": 10,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
   "the-string-cheese-incident-2027-n1": {
-    "rank": 10,
+    "rank": 11,
     "panel": "top",
     "first_seen": "2026-11-25"
   },
   "the-string-cheese-incident-2027-n2": {
-    "rank": 11,
+    "rank": 12,
     "panel": "top",
     "first_seen": "2026-11-25"
   },
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 4,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
@@ -1018,5 +1018,15 @@
     "rank": 14,
     "panel": "bottom",
     "first_seen": "2026-11-29"
+  },
+  "homixide-gang-2026": {
+    "rank": 2,
+    "panel": "bottom",
+    "first_seen": "2026-12-05"
+  },
+  "vincent-mason-2027": {
+    "rank": 4,
+    "panel": "bottom",
+    "first_seen": "2026-12-05"
   }
 }
