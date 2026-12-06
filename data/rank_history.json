@@ -510,12 +510,12 @@
     "first_seen": "2026-09-14"
   },
   "sabaton-2026": {
-    "rank": 9,
+    "rank": 7,
     "panel": "top",
     "first_seen": "2026-09-14"
   },
   "underoath-2026": {
-    "rank": 7,
+    "rank": 5,
     "panel": "top",
     "first_seen": "2026-09-14"
   },
@@ -660,7 +660,7 @@
     "first_seen": "2026-09-27"
   },
   "tyla-2026": {
-    "rank": 4,
+    "rank": 3,
     "panel": "top",
     "first_seen": "2026-09-30"
   },
@@ -750,17 +750,17 @@
     "first_seen": "2026-11-04"
   },
   "pentatonix-2026": {
-    "rank": 3,
+    "rank": 2,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "leanne-morgan-2027": {
-    "rank": 5,
+    "rank": 4,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "wolves-in-throne-room-2027": {
-    "rank": 20,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -770,12 +770,12 @@
     "first_seen": "2026-11-04"
   },
   "jason-bonham-2026": {
-    "rank": 18,
+    "rank": 16,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "stephen-wilson-jr-2026": {
-    "rank": 19,
+    "rank": 17,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -785,7 +785,7 @@
     "first_seen": "2026-11-04"
   },
   "meshell-ndegeocello-2027": {
-    "rank": 17,
+    "rank": 15,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -800,17 +800,17 @@
     "first_seen": "2026-11-04"
   },
   "chelsea-cutler-2027": {
-    "rank": 16,
-    "panel": "top",
-    "first_seen": "2026-11-04"
-  },
-  "tesseract-2027": {
     "rank": 14,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
+  "tesseract-2027": {
+    "rank": 12,
+    "panel": "top",
+    "first_seen": "2026-11-04"
+  },
   "samantha-fish-2026": {
-    "rank": 13,
+    "rank": 11,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -845,17 +845,17 @@
     "first_seen": "2026-11-05"
   },
   "thievery-corporation-2026": {
-    "rank": 15,
-    "panel": "bottom",
+    "rank": 19,
+    "panel": "top",
     "first_seen": "2026-11-05"
   },
   "key-glock-2026": {
-    "rank": 16,
-    "panel": "bottom",
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-05"
   },
   "meek-mill-2026": {
-    "rank": 11,
+    "rank": 10,
     "panel": "bottom",
     "first_seen": "2026-11-06"
   },
@@ -880,12 +880,12 @@
     "first_seen": "2026-11-11"
   },
   "alan-walker-2027": {
-    "rank": 13,
+    "rank": 12,
     "panel": "bottom",
     "first_seen": "2026-11-12"
   },
   "flo-2027": {
-    "rank": 8,
+    "rank": 6,
     "panel": "top",
     "first_seen": "2026-11-12"
   },
@@ -910,7 +910,7 @@
     "first_seen": "2026-11-15"
   },
   "kameron-marlowe-2027": {
-    "rank": 15,
+    "rank": 13,
     "panel": "top",
     "first_seen": "2026-11-15"
   },
@@ -935,12 +935,12 @@
     "first_seen": "2026-11-18"
   },
   "penelope-road-2026": {
-    "rank": 5,
+    "rank": 3,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "electric-avenue-the-80-s-mtv-experience-2027": {
-    "rank": 3,
+    "rank": 2,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -975,32 +975,32 @@
     "first_seen": "2026-11-18"
   },
   "stella-lefty-2027": {
-    "rank": 12,
+    "rank": 11,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "pablo-alboran-2027": {
-    "rank": 8,
+    "rank": 13,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 9,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 10,
+    "rank": 9,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
   "the-string-cheese-incident-2027-n1": {
-    "rank": 11,
+    "rank": 8,
     "panel": "top",
     "first_seen": "2026-11-25"
   },
   "the-string-cheese-incident-2027-n2": {
-    "rank": 12,
+    "rank": 9,
     "panel": "top",
     "first_seen": "2026-11-25"
   },
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 6,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
@@ -1020,12 +1020,12 @@
     "first_seen": "2026-11-29"
   },
   "homixide-gang-2026": {
-    "rank": 2,
+    "rank": 4,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   },
   "vincent-mason-2027": {
-    "rank": 4,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   }
