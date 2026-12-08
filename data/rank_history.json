@@ -510,7 +510,7 @@
     "first_seen": "2026-09-14"
   },
   "sabaton-2026": {
-    "rank": 6,
+    "rank": 7,
     "panel": "top",
     "first_seen": "2026-09-14"
   },
@@ -765,7 +765,7 @@
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 10,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-11-04"
   },
@@ -775,7 +775,7 @@
     "first_seen": "2026-11-04"
   },
   "stephen-wilson-jr-2026": {
-    "rank": 18,
+    "rank": 16,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -845,17 +845,17 @@
     "first_seen": "2026-11-05"
   },
   "thievery-corporation-2026": {
-    "rank": 16,
-    "panel": "top",
-    "first_seen": "2026-11-05"
-  },
-  "key-glock-2026": {
     "rank": 17,
     "panel": "top",
     "first_seen": "2026-11-05"
   },
+  "key-glock-2026": {
+    "rank": 18,
+    "panel": "top",
+    "first_seen": "2026-11-05"
+  },
   "meek-mill-2026": {
-    "rank": 11,
+    "rank": 9,
     "panel": "bottom",
     "first_seen": "2026-11-06"
   },
@@ -935,7 +935,7 @@
     "first_seen": "2026-11-18"
   },
   "penelope-road-2026": {
-    "rank": 4,
+    "rank": 3,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -980,27 +980,27 @@
     "first_seen": "2026-11-18"
   },
   "pablo-alboran-2027": {
-    "rank": 12,
+    "rank": 10,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 6,
+    "rank": 11,
     "panel": "bottom",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 13,
+    "rank": 12,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
   "the-string-cheese-incident-2027-n1": {
-    "rank": 7,
+    "rank": 8,
     "panel": "top",
     "first_seen": "2026-11-25"
   },
   "the-string-cheese-incident-2027-n2": {
-    "rank": 8,
+    "rank": 6,
     "panel": "top",
     "first_seen": "2026-11-25"
   },
@@ -1010,28 +1010,33 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 7,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
   "michelle-branch-2027": {
-    "rank": 8,
+    "rank": 15,
     "panel": "bottom",
     "first_seen": "2026-11-29"
   },
   "homixide-gang-2026": {
-    "rank": 5,
+    "rank": 4,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   },
   "vincent-mason-2027": {
-    "rank": 3,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   },
   "lucky-daye-2027": {
-    "rank": 9,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-12-07"
+  },
+  "daughtry-2027": {
+    "rank": 13,
+    "panel": "bottom",
+    "first_seen": "2026-12-08"
   }
 }
