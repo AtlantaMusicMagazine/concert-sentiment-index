@@ -515,7 +515,7 @@
     "first_seen": "2026-09-14"
   },
   "underoath-2026": {
-    "rank": 3,
+    "rank": 4,
     "panel": "top",
     "first_seen": "2026-09-14"
   },
@@ -885,7 +885,7 @@
     "first_seen": "2026-11-12"
   },
   "flo-2027": {
-    "rank": 4,
+    "rank": 3,
     "panel": "top",
     "first_seen": "2026-11-12"
   },
@@ -930,12 +930,12 @@
     "first_seen": "2026-11-17"
   },
   "yacht-rock-revue-2026": {
-    "rank": 4,
+    "rank": 3,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
   "penelope-road-2026": {
-    "rank": 3,
+    "rank": 2,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -985,7 +985,7 @@
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 6,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-19"
   },
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 7,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
@@ -1020,12 +1020,12 @@
     "first_seen": "2026-11-29"
   },
   "homixide-gang-2026": {
-    "rank": 5,
+    "rank": 4,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   },
   "vincent-mason-2027": {
-    "rank": 2,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   },
@@ -1035,13 +1035,13 @@
     "first_seen": "2026-12-07"
   },
   "daughtry-2027": {
-    "rank": 11,
-    "panel": "bottom",
+    "rank": 19,
+    "panel": "top",
     "first_seen": "2026-12-08"
   },
   "chuyin-2027": {
-    "rank": 19,
-    "panel": "top",
+    "rank": 11,
+    "panel": "bottom",
     "first_seen": "2026-12-09"
   },
   "dayseeker-2027": {
