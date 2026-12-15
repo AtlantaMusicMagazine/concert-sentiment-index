@@ -760,12 +760,12 @@
     "first_seen": "2026-11-04"
   },
   "wolves-in-throne-room-2027": {
-    "rank": 13,
+    "rank": 12,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 19,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -785,7 +785,7 @@
     "first_seen": "2026-11-04"
   },
   "meshell-ndegeocello-2027": {
-    "rank": 11,
+    "rank": 9,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -805,7 +805,7 @@
     "first_seen": "2026-11-04"
   },
   "tesseract-2027": {
-    "rank": 8,
+    "rank": 7,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -820,7 +820,7 @@
     "first_seen": "2026-11-04"
   },
   "bella-poarch-2027": {
-    "rank": 7,
+    "rank": 4,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -850,12 +850,12 @@
     "first_seen": "2026-11-05"
   },
   "key-glock-2026": {
-    "rank": 12,
+    "rank": 11,
     "panel": "top",
     "first_seen": "2026-11-05"
   },
   "meek-mill-2026": {
-    "rank": 20,
+    "rank": 19,
     "panel": "top",
     "first_seen": "2026-11-06"
   },
@@ -880,7 +880,7 @@
     "first_seen": "2026-11-11"
   },
   "alan-walker-2027": {
-    "rank": 15,
+    "rank": 14,
     "panel": "top",
     "first_seen": "2026-11-12"
   },
@@ -910,7 +910,7 @@
     "first_seen": "2026-11-15"
   },
   "kameron-marlowe-2027": {
-    "rank": 9,
+    "rank": 8,
     "panel": "top",
     "first_seen": "2026-11-15"
   },
@@ -930,7 +930,7 @@
     "first_seen": "2026-11-17"
   },
   "yacht-rock-revue-2026": {
-    "rank": 5,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -940,7 +940,7 @@
     "first_seen": "2026-11-18"
   },
   "electric-avenue-the-80-s-mtv-experience-2027": {
-    "rank": 3,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -975,18 +975,18 @@
     "first_seen": "2026-11-18"
   },
   "stella-lefty-2027": {
-    "rank": 14,
+    "rank": 13,
     "panel": "top",
     "first_seen": "2026-11-18"
   },
   "pablo-alboran-2027": {
-    "rank": 16,
+    "rank": 15,
     "panel": "top",
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 7,
-    "panel": "bottom",
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
@@ -1015,7 +1015,7 @@
     "first_seen": "2026-11-26"
   },
   "michelle-branch-2027": {
-    "rank": 17,
+    "rank": 16,
     "panel": "top",
     "first_seen": "2026-11-29"
   },
@@ -1050,7 +1050,7 @@
     "first_seen": "2026-12-12"
   },
   "jay-wheeler-2027": {
-    "rank": 18,
+    "rank": 17,
     "panel": "top",
     "first_seen": "2026-12-13"
   },
@@ -1063,5 +1063,15 @@
     "rank": 2,
     "panel": "bottom",
     "first_seen": "2026-12-13"
+  },
+  "daily-bread-2027-0313": {
+    "rank": 3,
+    "panel": "bottom",
+    "first_seen": "2026-12-15"
+  },
+  "cole-swindell-2027": {
+    "rank": 6,
+    "panel": "bottom",
+    "first_seen": "2026-12-15"
   }
 }
