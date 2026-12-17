@@ -765,7 +765,7 @@
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 19,
+    "rank": 20,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -855,8 +855,8 @@
     "first_seen": "2026-11-05"
   },
   "meek-mill-2026": {
-    "rank": 20,
-    "panel": "top",
+    "rank": 11,
+    "panel": "bottom",
     "first_seen": "2026-11-06"
   },
   "whitechapel-2026": {
@@ -930,7 +930,7 @@
     "first_seen": "2026-11-17"
   },
   "yacht-rock-revue-2026": {
-    "rank": 6,
+    "rank": 5,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -940,7 +940,7 @@
     "first_seen": "2026-11-18"
   },
   "electric-avenue-the-80-s-mtv-experience-2027": {
-    "rank": 5,
+    "rank": 6,
     "panel": "bottom",
     "first_seen": "2026-11-18"
   },
@@ -990,7 +990,7 @@
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 11,
+    "rank": 12,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
@@ -1035,13 +1035,13 @@
     "first_seen": "2026-12-07"
   },
   "daughtry-2027": {
-    "rank": 17,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-12-08"
   },
   "chuyin-2027": {
-    "rank": 12,
-    "panel": "bottom",
+    "rank": 17,
+    "panel": "top",
     "first_seen": "2026-12-09"
   },
   "dayseeker-2027": {
@@ -1050,7 +1050,7 @@
     "first_seen": "2026-12-12"
   },
   "jay-wheeler-2027": {
-    "rank": 18,
+    "rank": 19,
     "panel": "top",
     "first_seen": "2026-12-13"
   },
