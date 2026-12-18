@@ -760,12 +760,12 @@
     "first_seen": "2026-11-04"
   },
   "wolves-in-throne-room-2027": {
-    "rank": 12,
+    "rank": 11,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 20,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -850,13 +850,13 @@
     "first_seen": "2026-11-05"
   },
   "key-glock-2026": {
-    "rank": 11,
+    "rank": 12,
     "panel": "top",
     "first_seen": "2026-11-05"
   },
   "meek-mill-2026": {
-    "rank": 11,
-    "panel": "bottom",
+    "rank": 19,
+    "panel": "top",
     "first_seen": "2026-11-06"
   },
   "whitechapel-2026": {
@@ -985,12 +985,12 @@
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 7,
-    "panel": "bottom",
+    "rank": 20,
+    "panel": "top",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 12,
+    "rank": 9,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
@@ -1010,7 +1010,7 @@
     "first_seen": "2026-11-26"
   },
   "2hollis-2027": {
-    "rank": 8,
+    "rank": 7,
     "panel": "bottom",
     "first_seen": "2026-11-26"
   },
@@ -1025,23 +1025,23 @@
     "first_seen": "2026-12-05"
   },
   "vincent-mason-2027": {
-    "rank": 9,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-12-05"
   },
   "lucky-daye-2027": {
-    "rank": 10,
+    "rank": 12,
     "panel": "bottom",
     "first_seen": "2026-12-07"
   },
   "daughtry-2027": {
-    "rank": 18,
-    "panel": "top",
+    "rank": 13,
+    "panel": "bottom",
     "first_seen": "2026-12-08"
   },
   "chuyin-2027": {
-    "rank": 17,
-    "panel": "top",
+    "rank": 10,
+    "panel": "bottom",
     "first_seen": "2026-12-09"
   },
   "dayseeker-2027": {
@@ -1050,7 +1050,7 @@
     "first_seen": "2026-12-12"
   },
   "jay-wheeler-2027": {
-    "rank": 19,
+    "rank": 17,
     "panel": "top",
     "first_seen": "2026-12-13"
   },
@@ -1070,7 +1070,7 @@
     "first_seen": "2026-12-15"
   },
   "cole-swindell-2027": {
-    "rank": 13,
+    "rank": 11,
     "panel": "bottom",
     "first_seen": "2026-12-15"
   },
