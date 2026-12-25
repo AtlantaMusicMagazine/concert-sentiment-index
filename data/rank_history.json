@@ -760,7 +760,7 @@
     "first_seen": "2026-11-04"
   },
   "wolves-in-throne-room-2027": {
-    "rank": 12,
+    "rank": 11,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -880,7 +880,7 @@
     "first_seen": "2026-11-11"
   },
   "alan-walker-2027": {
-    "rank": 14,
+    "rank": 13,
     "panel": "top",
     "first_seen": "2026-11-12"
   },
@@ -975,12 +975,12 @@
     "first_seen": "2026-11-18"
   },
   "stella-lefty-2027": {
-    "rank": 13,
+    "rank": 12,
     "panel": "top",
     "first_seen": "2026-11-18"
   },
   "pablo-alboran-2027": {
-    "rank": 11,
+    "rank": 14,
     "panel": "top",
     "first_seen": "2026-11-18"
   },
@@ -990,7 +990,7 @@
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 10,
+    "rank": 11,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
@@ -1015,7 +1015,7 @@
     "first_seen": "2026-11-26"
   },
   "michelle-branch-2027": {
-    "rank": 11,
+    "rank": 12,
     "panel": "bottom",
     "first_seen": "2026-11-29"
   },
@@ -1030,7 +1030,7 @@
     "first_seen": "2026-12-05"
   },
   "lucky-daye-2027": {
-    "rank": 8,
+    "rank": 9,
     "panel": "bottom",
     "first_seen": "2026-12-07"
   },
@@ -1040,12 +1040,12 @@
     "first_seen": "2026-12-08"
   },
   "chuyin-2027": {
-    "rank": 12,
+    "rank": 13,
     "panel": "bottom",
     "first_seen": "2026-12-09"
   },
   "dayseeker-2027": {
-    "rank": 9,
+    "rank": 10,
     "panel": "bottom",
     "first_seen": "2026-12-12"
   },
@@ -1070,7 +1070,7 @@
     "first_seen": "2026-12-15"
   },
   "cole-swindell-2027": {
-    "rank": 13,
+    "rank": 8,
     "panel": "bottom",
     "first_seen": "2026-12-15"
   },
@@ -1103,5 +1103,10 @@
     "rank": 18,
     "panel": "top",
     "first_seen": "2026-12-24"
+  },
+  "chiodos-2027": {
+    "rank": 17,
+    "panel": "bottom",
+    "first_seen": "2026-12-25"
   }
 }
