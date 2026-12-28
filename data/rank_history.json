@@ -765,7 +765,7 @@
     "first_seen": "2026-11-04"
   },
   "kamijo-2027": {
-    "rank": 19,
+    "rank": 20,
     "panel": "top",
     "first_seen": "2026-11-04"
   },
@@ -985,12 +985,12 @@
     "first_seen": "2026-11-18"
   },
   "gregory-alan-isakov-2027": {
-    "rank": 20,
-    "panel": "top",
+    "rank": 12,
+    "panel": "bottom",
     "first_seen": "2026-11-19"
   },
   "gregory-alan-isakov-2027-0217": {
-    "rank": 12,
+    "rank": 13,
     "panel": "bottom",
     "first_seen": "2026-11-20"
   },
@@ -1015,8 +1015,8 @@
     "first_seen": "2026-11-26"
   },
   "michelle-branch-2027": {
-    "rank": 13,
-    "panel": "bottom",
+    "rank": 15,
+    "panel": "top",
     "first_seen": "2026-11-29"
   },
   "homixide-gang-2026": {
@@ -1035,7 +1035,7 @@
     "first_seen": "2026-12-07"
   },
   "daughtry-2027": {
-    "rank": 15,
+    "rank": 16,
     "panel": "top",
     "first_seen": "2026-12-08"
   },
@@ -1050,7 +1050,7 @@
     "first_seen": "2026-12-12"
   },
   "jay-wheeler-2027": {
-    "rank": 16,
+    "rank": 17,
     "panel": "top",
     "first_seen": "2026-12-13"
   },
@@ -1085,7 +1085,7 @@
     "first_seen": "2026-12-19"
   },
   "remi-wolf-2027": {
-    "rank": 17,
+    "rank": 18,
     "panel": "top",
     "first_seen": "2026-12-21"
   },
@@ -1100,7 +1100,7 @@
     "first_seen": "2026-12-22"
   },
   "dashboard-confessional-2027": {
-    "rank": 18,
+    "rank": 19,
     "panel": "top",
     "first_seen": "2026-12-24"
   },
@@ -1108,5 +1108,10 @@
     "rank": 17,
     "panel": "bottom",
     "first_seen": "2026-12-25"
+  },
+  "dei-v-2027": {
+    "rank": 18,
+    "panel": "bottom",
+    "first_seen": "2026-12-28"
   }
 }
